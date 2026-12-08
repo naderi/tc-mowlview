@@ -20,6 +20,8 @@ Nativ und schnell: keine Browser-Engine, keine Laufzeitumgebung, nichts zu insta
 - CommonMark mit den GitHub-Erweiterungen: Tabellen, Aufgabenlisten, Durchstreichen, Autolinks, Fußnoten und Hinweisboxen (NOTE, TIP, IMPORTANT, WARNING, CAUTION)
 - Inline-HTML und HTML-Blöcke: `kbd`, `sub`, `sup`, zentrierte Bilder und aufklappbare `details`-Abschnitte
 - Syntaxhervorhebung in Codeblöcken (C/C++, C#, Java, JavaScript/TypeScript, Python, Rust, Go, JSON, diff und viele mehr)
+- Mathematische Formeln: `$…$` im Text, `$$…$$` oder `math`-Codeblöcke als zentrierte Formel, nativ gezeichnet – Brüche, Wurzeln, Summen und Integrale mit Grenzen, griechische Buchstaben und Symbole, Matrizen, `cases`, ausgerichtete Gleichungen; eine Formel mit nicht unterstützten Befehlen wird als Quelltext gezeigt
+- Emoji in Farbe, direkt eingegeben oder als GitHub-Kürzel wie `:smile:`
 - Diagramme: Mermaid in `mermaid`-Codeblöcken wird als Bild gezeichnet – Flussdiagramme (alle Richtungen, Knotenformen, Linienarten, Beschriftungen, Untergruppen, `style` und `classDef`), Sequenz-, Klassen-, Zustands-, Entity-Relationship-, Gantt-, Timeline-, Git-Graph-, Mindmap-, Kreis-, Quadranten-, XY- (Balken und Linien), User-Journey-, Radar-, Packet-, Kanban-, Sankey-, Block-, Requirement-, C4- und Architekturdiagramme; eine Datei, die nur ein Diagramm enthält (ohne Codeblock-Umrandung), wird als Diagramm gezeichnet
 - Bilder aus lokalen Dateien: PNG, JPEG, GIF, BMP, TIFF, ICO (WebP/HEIC mit den Windows-Codecs), in hoher Qualität skaliert
 - Bilder aus dem Internet (`https`; `http`-Links werden über `https` geladen): standardmäßig aus, mit dem Schalter *Bilder aus dem Internet* in der Ansicht einschaltbar – bis dahin steht ein Platzhalter mit dem Alternativtext da; SVG-Bilder wie Badges werden ebenfalls gezeichnet; die Einstellung wird gespeichert
@@ -35,7 +37,7 @@ Nativ und schnell: keine Browser-Engine, keine Laufzeitumgebung, nichts zu insta
 - Statusleiste mit Format, Kodierung und Wort- bzw. Zeilenzahl
 - Drucken (Datei > Drucken): das gezeigte Dokument (in der Quelltext-Ansicht der Quelltext) auf weißem Papier in Druckgröße, Seitenumbrüche zwischen den Zeilen, mit Seitenzahlen; Papier standardmäßig A4 (das gewählte Papier wird gemerkt, `PaperSize` in `MowlView.ini`: 9 = A4, 1 = Letter); Ränder aus den Druckeinstellungen von Total Commander, oder `PrintMargins` in `MowlView.ini` (mm, ein Wert oder links,oben,rechts,unten), um sie zu überschreiben; `PrintPageNumbers=0` schaltet die Seitenzahlen aus
 - Kodierungen: UTF-8, UTF-16 (mit oder ohne BOM), Windows-1252
-- Oberfläche auf Deutsch und Englisch (richtet sich nach der Windows-Sprache)
+- Oberfläche in elf Sprachen (siehe [Sprachen](#sprachen))
 
 ## Download und Installation
 
@@ -59,7 +61,7 @@ Weitere Optionen – *Design*, *Knöpfe*, *Schriftart*, *Gehe zu Überschrift* �
 
 ## Sprachen
 
-MowlView gibt es auf Englisch, Deutsch, Spanisch, Französisch, Russisch, Ukrainisch, Chinesisch (vereinfacht), Hindi, Portugiesisch und Persisch. Es folgt der Windows-Anzeigesprache; eine andere Sprache wählst du über das Rechtsklick-Menü (*Sprache der Oberfläche*) oder mit `Language=<Name oder Kürzel>` in der `MowlView.ini` (zum Beispiel `Persian` oder `fa`; `auto` folgt Windows, `tc` der Sprache von Total Commander – auch als Eintrag *Wie Total Commander*).
+MowlView gibt es auf Englisch, Deutsch, Spanisch, Französisch, Russisch, Ukrainisch, Chinesisch (vereinfacht und traditionell), Hindi, Portugiesisch und Persisch. Es folgt der Windows-Anzeigesprache; eine andere Sprache wählst du über das Rechtsklick-Menü (*Sprache der Oberfläche*) oder mit `Language=<Name oder Kürzel>` in der `MowlView.ini` (zum Beispiel `Persian` oder `fa`; `auto` folgt Windows, `tc` der Sprache von Total Commander – auch als Eintrag *Wie Total Commander*).
 
 Die Texte stehen in einfachen `.lng`-Dateien im Ordner `Languages`. Für eine neue Sprache kopierst du `Languages\Template.lng`, übersetzt die rechten Seiten und speicherst sie unter einem neuen Namen – sie erscheint dann in der Sprachliste.
 

@@ -20,6 +20,8 @@ Native and fast: no browser engine, no runtime, nothing to install besides the p
 - CommonMark with the GitHub extensions: tables, task lists, strikethrough, autolinks, footnotes and alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION)
 - Inline HTML and HTML blocks: `kbd`, `sub`, `sup`, centred images and collapsible `details` sections
 - Syntax highlighting in code blocks (C/C++, C#, Java, JavaScript/TypeScript, Python, Rust, Go, JSON, diff and many more)
+- Math formulas: `$…$` inline, `$$…$$` or `math` code blocks as centred formulas, drawn natively – fractions, roots, sums and integrals with limits, Greek letters and symbols, matrices, `cases`, aligned equations; a formula that uses something unsupported is shown as its source
+- Emoji in color, typed directly or as GitHub shortcodes such as `:smile:`
 - Diagrams: Mermaid in `mermaid` code blocks is drawn as pictures – flowcharts (all directions, node shapes, line styles, labels, subgraphs, `style` and `classDef`), sequence, class, state, entity relationship, Gantt, timeline, Git graph, mind map, pie, quadrant, XY (bar and line), user journey, radar, packet, kanban, Sankey, block, requirement, C4 and architecture diagrams; a file that contains only a diagram (no code fence) is drawn as the diagram
 - Pictures from local files: PNG, JPEG, GIF, BMP, TIFF, ICO (WebP/HEIC with the Windows codecs), scaled in high quality
 - Pictures from the internet (`https`; `http` links are loaded over `https`): off by default, switch *Pictures from the internet* on in the preview – until then a placeholder with the alt text is shown; SVG pictures such as badges are drawn too; the setting is saved
@@ -35,7 +37,7 @@ Native and fast: no browser engine, no runtime, nothing to install besides the p
 - Status bar with format, encoding and word or line count
 - Printing (File > Print): the rendered document (or the source, in source view) on white paper at print size, broken between lines, with page numbers; paper A4 by default (the paper you choose is remembered, `PaperSize` in `MowlView.ini`: 9 = A4, 1 = Letter); margins from Total Commander's print settings, or `PrintMargins` in `MowlView.ini` (mm, one value or left,top,right,bottom) to override them; `PrintPageNumbers=0` switches the numbers off
 - Text encodings: UTF-8, UTF-16 (with or without BOM), Windows-1252
-- English and German user interface (follows the Windows language)
+- User interface in eleven languages (see [Languages](#languages))
 
 ## Download and installation
 
@@ -59,7 +61,7 @@ More options – *Theme*, *Buttons*, *Font*, *Go to heading* – are in the cont
 
 ## Languages
 
-MowlView speaks English, German, Spanish, French, Russian, Ukrainian, Chinese (Simplified), Hindi, Portuguese and Persian. It follows the Windows display language; to pick another one, use the right-click menu (*Interface language*) or set `Language=<name or code>` in `MowlView.ini` (for example `Persian` or `fa`; `auto` follows Windows, `tc` follows Total Commander's own language – also the entry *Like Total Commander*).
+MowlView speaks English, German, Spanish, French, Russian, Ukrainian, Chinese (Simplified and Traditional), Hindi, Portuguese and Persian. It follows the Windows display language; to pick another one, use the right-click menu (*Interface language*) or set `Language=<name or code>` in `MowlView.ini` (for example `Persian` or `fa`; `auto` follows Windows, `tc` follows Total Commander's own language – also the entry *Like Total Commander*).
 
 The texts are plain `.lng` files in the `Languages` folder. To add a language, copy `Languages\Template.lng`, translate the right-hand sides and save it under a new name – it appears in the language list.
 
