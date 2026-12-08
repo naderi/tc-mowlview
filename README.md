@@ -18,6 +18,7 @@ Native and fast: no browser engine, no runtime, nothing to install besides the p
 ## Features
 
 - CommonMark with the GitHub extensions: tables, task lists, strikethrough, autolinks, footnotes and alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION)
+- Highlighted text: `==marked==` or `<mark>marked</mark>`
 - Inline HTML and HTML blocks: `kbd`, `sub`, `sup`, centred images and collapsible `details` sections
 - Syntax highlighting in code blocks (C/C++, C#, Java, JavaScript/TypeScript, Python, Rust, Go, JSON, diff and many more)
 - Math formulas: `$…$` inline, `$$…$$` or `math` code blocks as centred formulas, drawn natively – fractions, roots, sums and integrals with limits, Greek letters and symbols, matrices, `cases`, aligned equations; a formula that uses something unsupported is shown as its source
