@@ -19,7 +19,7 @@ Nativ und schnell: keine Browser-Engine, keine Laufzeitumgebung, nichts zu insta
 
 - CommonMark mit den GitHub-Erweiterungen: Tabellen, Aufgabenlisten, Durchstreichen, Autolinks, Fußnoten und Hinweisboxen (NOTE, TIP, IMPORTANT, WARNING, CAUTION)
 - Markierter Text: `==markiert==` oder `<mark>markiert</mark>`
-- Inline-HTML und HTML-Blöcke: `kbd`, `sub`, `sup`, zentrierte Bilder und aufklappbare `details`-Abschnitte
+- Inline-HTML und HTML-Blöcke: `kbd`, `sub`, `sup`, zentrierte Bilder und aufklappbare `details`-Abschnitte und gestaltete Boxen (`<div style="background-color: ...; padding: ...; border-radius: ...">`)
 - Syntaxhervorhebung in Codeblöcken (C/C++, C#, Java, JavaScript/TypeScript, Python, Rust, Go, JSON, diff und viele mehr)
 - Mathematische Formeln: `$…$` im Text, `$$…$$` oder `math`-Codeblöcke als zentrierte Formel, nativ gezeichnet – Brüche, Wurzeln, Summen und Integrale mit Grenzen, griechische Buchstaben und Symbole, Matrizen, `cases`, ausgerichtete Gleichungen; eine Formel mit nicht unterstützten Befehlen wird als Quelltext gezeigt
 - Emoji in Farbe, direkt eingegeben oder als GitHub-Kürzel wie `:smile:`
