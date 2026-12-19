@@ -35,6 +35,8 @@ Nativ und schnell: keine Browser-Engine, keine Laufzeitumgebung, nichts zu insta
 - Helles und dunkles Design: automatisch wie Windows, wie Total Commander oder fest – im Windows-11-Look
 - Farbschemen: 24 mitgeliefert (Catppuccin, Gruvbox, Solarized, Tokyo Night, One, GitHub u. a.) im Ordner `Themes`, im Format der VS-Code-Farbthemen; Kontextmenü → Farbschema… öffnet eine Liste, die jedes Schema sofort anzeigt (OK übernimmt es, Abbrechen stellt das vorherige wieder her), eines für Hell und eines für Dunkel, eigene Dateien werden ebenfalls erkannt
 - Knöpfe oben, in der Statusleiste oder ausgeblendet (*Knöpfe* im Kontextmenü)
+- **Suchfeld** (optional, standardmäßig aus): `Search=1` in `MowlView.ini` zeigt ein Suchfeld mit Pfeilen in der Leiste, `Search=2` nur einen Such-Knopf, der es öffnet, `Search=3` ein kleines Overlay in der oberen rechten Ecke des Textes (Esc schließt es zuerst, ein zweites Esc den Lister). Eingabe = nächster Treffer, Umschalt+Eingabe = vorheriger; alle Treffer werden markiert. Der Knopf `.*` sucht mit einem regulären Ausdruck (gemerkt als `SearchRegex=`). Strg+Umschalt+F springt ins Feld (`SearchKey=` ändert das, z. B. `F` für Strg+F). Neben dem Feld stehen die Nummer des aktuellen Treffers und die Zahl aller Treffer („3 / 12“, rot „Nicht gefunden“); der Suchtext der Total-Commander-Suche (F7) wird ins Feld übernommen.
+- **Datei bearbeiten:** F4 oder Strg+E (`EditKey=` ändert den Buchstaben, leer = nur F4) oder Kontextmenü → *Im Editor öffnen* öffnet die Datei in einem Editor, den man mit `Editor=` in `MowlView.ini` festlegt (Programm und Parameter; leer = Editor des Total Commander, sonst Notepad). `EditorArgs=` ersetzt die Parameter, damit der Editor die Datei dort öffnen kann, wo man gerade liest: `%1` oder `%FILE%` ist die Datei, `%LINE%` und `%COL%` die Position des Textcursors (sonst der Auswahl, sonst des Anfangs der Ansicht), von 1 gezählt – z. B. `EditorArgs="%FILE%:%LINE%:%COL%"` für Editoren, die `datei:zeile:spalte` verstehen.
 - Statusleiste mit Format, Kodierung und Wort- bzw. Zeilenzahl
 - Drucken (Datei > Drucken): das gezeigte Dokument (in der Quelltext-Ansicht der Quelltext) auf weißem Papier in Druckgröße, Seitenumbrüche zwischen den Zeilen, mit Seitenzahlen; Papier standardmäßig A4 (das gewählte Papier wird gemerkt, `PaperSize` in `MowlView.ini`: 9 = A4, 1 = Letter); Ränder aus den Druckeinstellungen von Total Commander, oder `PrintMargins` in `MowlView.ini` (mm, ein Wert oder links,oben,rechts,unten), um sie zu überschreiben; `PrintPageNumbers=0` schaltet die Seitenzahlen aus
 - Kodierungen: UTF-8, UTF-16 (mit oder ohne BOM), Windows-1252
@@ -56,6 +58,8 @@ Die Einstellungen liegen in `MowlView.ini` neben dem Plugin.
 | Strg+Plus / Strg+Minus / Strg+0 | *Vergrößern* / *Verkleinern* / *Zoom zurücksetzen* (auch Strg+Mausrad) |
 | Strg+A, Strg+C | *Alles markieren*, *Kopieren* |
 | F7 | Suchen (Suche des Total Commander) |
+| Strg+Umschalt+F | Ins Suchfeld springen (wenn aktiviert) |
+| F4 / Strg+E | Datei im Editor öffnen |
 | F1 | Info |
 
 Weitere Optionen – *Design*, *Knöpfe*, *Schriftart*, *Gehe zu Überschrift* – stehen im Kontextmenü (Rechtsklick).
