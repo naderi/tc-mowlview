@@ -29,8 +29,8 @@ Native and fast: no browser engine, no runtime, nothing to install besides the p
 - Reading column: the preview shows the text in a column of comfortable line length (about 38 em, like in eReader; `NarrowWidth` in `MowlView.ini` sets the width in em) or in the full window width – button next to the views, Ctrl+R or context menu → *Narrow text column*; the slider and the − / + buttons next to it change the width with the mouse, and can move to the status bar (context menu → *Width controls in the status bar*)
 - Right-to-left text (Arabic, Hebrew, Persian) is detected per paragraph and gets its own font
 - Clickable links: jumps within the document, to other Markdown files (opened in the viewer; Alt+Left, Backspace or the mouse back button returns) and web addresses; *Go to heading* in the context menu; link and picture titles (`[text](url "Title")`, `![alt](src "Title")`) appear as a tooltip; headings accept an explicit id (`## Title {#my-id}` or `## Title (#my-id)`)
-- Text cursor: switch it on with Ctrl+K or a click into the text, move with the arrow keys, Home/End and Ctrl+arrows, select with Shift
-- Selectable fonts for text, right-to-left text and code
+- Text cursor: switch it on with Ctrl+K or a click into the text, move with the arrow keys, Home/End and Ctrl+arrows, select with Shift. Switched on with Ctrl+K or the menu it stays on (`TextCursor=1`)
+- Selectable fonts for text, right-to-left text and code (code: monospaced fonts; `AllFonts=1` offers every font)
 - Code view: right-to-left lines are laid out and selected correctly; optional toolbar buttons for left / right alignment (context menu → *Alignment buttons (code)*)
 - Light and dark design: automatic like Windows, like Total Commander, or fixed – in the Windows 11 look
 - Color schemes: 24 included (Catppuccin, Gruvbox, Solarized, Tokyo Night, One, GitHub and more) in the `Themes` folder, VS Code color theme format; context menu → Color scheme… opens a list that shows every scheme at once (OK keeps it, Cancel restores the previous one), one for light and one for dark, your own files are picked up too
